@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ArcadeOps</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="dashboard">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">▚▚</span>
+        <div>
+          <h1>ArcadeOps</h1>
+          <p class="subtitle">Neon Alley venue, live floor</p>
+        </div>
+      </div>
+      <div class="clock">21:40</div>
+    </header>
+
+    <section class="cards">
+      <article class="card revenue-card">
+        <p class="card-label">Revenue tonight</p>
+        <p class="revenue" id="revenue">$3,120</p>
+        <div class="revenue-track">
+          <div class="revenue-bar" style="width: 42%"></div>
+        </div>
+        <p class="goal">Goal $7,500</p>
+      </article>
+
+      <article class="card score-card">
+        <p class="card-label">Top score</p>
+        <p class="top-score" id="top-score">98,750</p>
+        <p class="score-meta">Galaxis III</p>
+      </article>
+
+      <article class="card plays-card">
+        <p class="card-label">Plays logged</p>
+        <p class="play-count" id="play-count">0</p>
+        <button id="log-play" class="btn">Log a play</button>
+      </article>
+    </section>
+
+    <section class="columns">
+      <div class="panel">
+        <h2>Live leaderboard</h2>
+        <ul class="leaderboard">
+          <li><span class="rank">1</span><span class="name">RoxXor</span><span class="pts">98,750</span></li>
+          <li><span class="rank">2</span><span class="name">PixelWitch</span><span class="pts">91,200</span></li>
+          <li><span class="rank">3</span><span class="name">DJ_Crash</span><span class="pts">86,040</span></li>
+          <li><span class="rank">4</span><span class="name">NovaByte</span><span class="pts">74,500</span></li>
+          <li><span class="rank">5</span><span class="name">Quartzy</span><span class="pts">69,300</span></li>
+        </ul>
+
+        <form id="add-player-form" class="add-form">
+          <input id="player-name" type="text" placeholder="New player name" />
+          <button type="submit" class="btn btn-ghost">Add</button>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h2>Cabinets</h2>
+        <ul class="cabinets">
+          <li class="cabinet"><span class="cab-name">Galaxis III</span><span class="status online">online</span></li>
+          <li class="cabinet"><span class="cab-name">Neon Drift</span><span class="status online">online</span></li>
+          <li class="cabinet"><span class="cab-name">Bit Brawler</span><span class="status offline">offline</span></li>
+          <li class="cabinet"><span class="cab-name">Laser Sumo</span><span class="status online">online</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script defer src="app.js"></script>
+</body>
+</html>
